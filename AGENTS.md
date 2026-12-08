@@ -11,7 +11,8 @@ prayer content and maroon-and-gold branding come from that source.
 
 - **Platforms:** iOS and iPadOS. The project does not declare native macOS or
   visionOS targets; Mac users can run the iPad build if "Designed for iPad"
-  distribution is enabled.
+  distribution is enabled. iPad supports all four orientations (required for App
+  Store multitasking); iPhone is portrait-only.
 - **Deployment target:** iOS 27.2
 - **Language / tooling:** Swift 5 language mode, SwiftUI, Observation
 - **Dependencies:** none — system frameworks only (`SwiftUI`, `Observation`,
